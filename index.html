@@ -18,7 +18,7 @@
       <div class="actions">
         <a href="#proyectos" class="btn primary">Ver proyectos</a>
         <a href="https://github.com/TuxedoMasck" target="_blank" rel="noreferrer" class="btn">GitHub</a>
-        <a href="www.linkedin.com/in/caleb-espitia-dev" target="_blank" rel="noreferrer" class="btn">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/caleb-espitia-dev" target="_blank" rel="noreferrer" class="btn">LinkedIn</a>
       </div>
     </div>
   </header>
@@ -27,22 +27,31 @@
     <section id="proyectos">
       <h2>Proyectos destacados</h2>
       <div class="grid">
+        <article class="card featured">
+          <div class="card-header">
+            <h3>Fénix — Gestión Universitaria</h3>
+            <span class="badge">MVP Auditado</span>
+          </div>
+          <p>
+            Plataforma móvil creada para UAM Cuajimalpa que centraliza avisos, cursos y perfiles
+            por rol. Desarrollada en solitario (37/40 commits) con autenticación, políticas RLS,
+            almacenamiento de PDFs y Edge Functions en Supabase.
+          </p>
+          <div class="card-footer">
+            <span class="stack">Flutter · Dart · Supabase (PostgreSQL)</span>
+            <a href="https://github.com/TuxedoMasck/fenix" target="_blank" rel="noreferrer" class="card-link">Ver repo →</a>
+          </div>
+        </article>
+
         <article class="card">
           <h3>H.E.A.R.B.I.E</h3>
           <p>
             Asistente de voz y robot basado en ESP32 con lectura de sensores en microcontrolador y
             descarga a Python para búsquedas, control multimedia y diagnóstico de placas.
           </p>
-          <span class="stack">ESP32 · Python · Hardware</span>
-        </article>
-
-        <article class="card">
-          <h3>APIs REST y Tiempo Real</h3>
-          <p>
-            Servicios cliente-servidor, autenticación, modelado relacional y canales bidireccionales
-            con WebSockets diseñados para baja latencia.
-          </p>
-          <span class="stack">Backend · SQL · WebSockets</span>
+          <div class="card-footer">
+            <span class="stack">ESP32 · Python · Hardware</span>
+          </div>
         </article>
 
         <article class="card">
@@ -51,7 +60,9 @@
             Flujos de trabajo en Linux/Ubuntu vía SSH, control de versiones con GitHub y scripts
             orientados a mantenibilidad.
           </p>
-          <span class="stack">Ubuntu · SSH · Git</span>
+          <div class="card-footer">
+            <span class="stack">Ubuntu · SSH · Git</span>
+          </div>
         </article>
       </div>
     </section>
