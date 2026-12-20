@@ -3,34 +3,77 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gerardo Mondragón (TuxedoMasck) — Backend & Full Stack</title>
+  <title>Gerardo Mondragón (TuxedoMasck) — Backend &amp; Full Stack</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="hero">
-    <div class="container">
-      <p class="tag">CDMX · Ingeniería en Computación (UAM Cuajimalpa)</p>
-      <h1>Gerardo Mondragón</h1>
-      <p class="subtitle">
-        Desarrollador Backend y Full Stack enfocado en APIs REST, sistemas en tiempo real (WebSockets),
-        administración de bases de datos y hardware embebido con ESP32.
-      </p>
-      <div class="actions">
-        <a href="#proyectos" class="btn primary">Ver proyectos</a>
-        <a href="https://github.com/TuxedoMasck" target="_blank" rel="noreferrer" class="btn">GitHub</a>
-        <a href="https://www.linkedin.com/in/caleb-espitia-dev" target="_blank" rel="noreferrer" class="btn">LinkedIn</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">TM</span>
+        <span>TuxedoMasck</span>
+      </a>
+      <div class="nav-links">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#stack">Stack</a>
+        <a href="https://github.com/TuxedoMasck" target="_blank" rel="noreferrer">GitHub</a>
       </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-layout">
+      <div>
+        <p class="tag">CDMX · Ingeniería en Computación (UAM Cuajimalpa)</p>
+        <h1>Gerardo <span class="text-red">Mondragón</span></h1>
+        <p class="subtitle">
+          Desarrollador Backend y Full Stack enfocado en APIs REST, sistemas en tiempo real (WebSockets),
+          administración de bases de datos y hardware embebido con ESP32.
+        </p>
+        <div class="actions">
+          <a href="#proyectos" class="btn primary">Ver proyectos</a>
+          <a href="https://github.com/TuxedoMasck" target="_blank" rel="noreferrer" class="btn">GitHub</a>
+          <a href="https://www.linkedin.com/in/caleb-espitia-dev" target="_blank" rel="noreferrer" class="btn">LinkedIn</a>
+        </div>
+      </div>
+
+      <aside class="status-panel" aria-label="Resumen técnico">
+        <div class="status-row">
+          <span class="dot"></span>
+          <span>Disponible · Backend / Full Stack</span>
+        </div>
+        <dl class="metrics">
+          <div>
+            <dt>Enfoque</dt>
+            <dd>APIs, SQL &amp; WS</dd>
+          </div>
+          <div>
+            <dt>Entorno</dt>
+            <dd>Linux / SSH / Git</dd>
+          </div>
+          <div>
+            <dt>Hardware</dt>
+            <dd>ESP32 &amp; Python</dd>
+          </div>
+        </dl>
+      </aside>
     </div>
   </header>
 
   <main class="container">
     <section id="proyectos">
-      <h2>Proyectos destacados</h2>
+      <div class="section-head">
+        <h2>Proyectos destacados</h2>
+        <span class="section-meta">Selección técnica</span>
+      </div>
+
       <div class="grid">
         <article class="card featured">
           <div class="card-header">
             <h3>Fénix — Gestión Universitaria</h3>
-            <span class="badge">MVP Auditado</span>
+            <span class="badge badge-gold">MVP Auditado</span>
           </div>
           <p>
             Plataforma móvil creada para UAM Cuajimalpa que centraliza avisos, cursos y perfiles
@@ -38,13 +81,16 @@
             almacenamiento de PDFs y Edge Functions en Supabase.
           </p>
           <div class="card-footer">
-            <span class="stack">Flutter · Dart · Supabase (PostgreSQL)</span>
+            <span class="stack">Flutter · Dart · Supabase</span>
             <a href="https://github.com/TuxedoMasck/fenix" target="_blank" rel="noreferrer" class="card-link">Ver repo →</a>
           </div>
         </article>
 
         <article class="card">
-          <h3>H.E.A.R.B.I.E</h3>
+          <div class="card-header">
+            <h3>H.E.A.R.B.I.E</h3>
+            <span class="badge badge-red">IoT</span>
+          </div>
           <p>
             Asistente de voz y robot basado en ESP32 con lectura de sensores en microcontrolador y
             descarga a Python para búsquedas, control multimedia y diagnóstico de placas.
@@ -55,7 +101,10 @@
         </article>
 
         <article class="card">
-          <h3>Infraestructura y Automatización</h3>
+          <div class="card-header">
+            <h3>Infraestructura y Automatización</h3>
+            <span class="badge badge-red">Ops</span>
+          </div>
           <p>
             Flujos de trabajo en Linux/Ubuntu vía SSH, control de versiones con GitHub y scripts
             orientados a mantenibilidad.
@@ -68,7 +117,10 @@
     </section>
 
     <section id="stack">
-      <h2>Stack y enfoque</h2>
+      <div class="section-head">
+        <h2>Stack y enfoque</h2>
+        <span class="section-meta">Fundamentos</span>
+      </div>
       <ul class="skills">
         <li>Arquitectura Cliente-Servidor y REST</li>
         <li>Bases de Datos (diseño, índices, consultas)</li>
@@ -79,8 +131,9 @@
   </main>
 
   <footer>
-    <div class="container">
+    <div class="container footer-inner">
       <p>TuxedoMasck · Disponible para roles Junior / Trainee en Backend y Full Stack.</p>
+      <span class="gold-note">CDMX · GitHub Pages</span>
     </div>
   </footer>
 </body>
